@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<div class="container mt-5">
+    <h2 class="text-white mb-4">Biblioteca de juegos</h2>
+
+    <div class="row g-4">
+        {% for producto in producto_list %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{{ producto.imagen }}" class="card-img-top img-fluid" style="height:200px; object-fit: cover;" alt="{{ producto.nombre }}">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">{{ producto.nombre }}</h5>
+                    <p class="card-text flex-grow-1">{{ producto.descripcion }}</p>
+                    <a href="{% url 'detalles' producto.id %}" class="btn btn-primary mt-auto">
+                        {% if producto.precio %}CLP$ {{ producto.precio }}{% else %}GRATIS{% endif %}
+                    </a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <a href="{% url 'principal' %}" class="btn btn-primary btn-lg mt-5">VOLVER</a>
+</div>
+{% endblock %}

@@ -1,0 +1,163 @@
+{% extends 'base.html' %}
+
+{% block main %}
+
+<div class="container mt-5">
+    <h2 class="text-white mb-4">Biblioteca de juegos</h2>
+
+    <div class="d-flex flex-wrap mb-5 gap-2">
+        <a href="#aventura" class="btn btn-primary">Aventura</a>
+        <a href="#supervivencia" class="btn btn-primary">Supervivencia</a>
+        <a href="#simulacion" class="btn btn-primary">Simulación</a>
+        <a href="#multijugador" class="btn btn-primary">Multijugador</a>
+    </div>
+
+    <h1 id="aventura" class="mb-4">Aventura y Acción</h1>
+    <div class="row g-4 mb-5">
+        {% for producto in producto_list %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/capsule_616x353.jpg?t=1750273815"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Lethal Company">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Lethal Company</h5>
+                    <p class="card-text flex-grow-1">Juego de terror cooperativo y sigilo, con objetivos que cumplir mientras evitas amenazas mortales.</p>
+                    <a href="{% url 'detalles' %}" class="btn btn-primary mt-auto">CLP$ 3.233</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/ncom/software/switch-2/70010000095431/b664445df3f7a3765a760822d725ea1853bc6f43d2aa96ccee81d6f45cb281ef"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Mario Kart">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Mario Kart</h5>
+                    <p class="card-text flex-grow-1">Juego de carreras divertido con distintos circuitos y modos multijugador.</p>
+                    <a href="{% url 'detalles1' %}" class="btn btn-primary mt-auto">CLP$ 28.990</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_616x353.jpg?t=1741142800"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Resident Evil Village">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Resident Evil Village</h5>
+                    <p class="card-text flex-grow-1">Juego de terror y supervivencia con combates desafiantes y narrativa intensa en un mundo inquietante.</p>
+                    <a href="{% url 'detalles2' %}" class="btn btn-primary mt-auto">CLP$ 29.990</a>
+                </div>
+            </div>
+        </div>
+         {% endfor %}
+    </div>
+
+    <h1 id="supervivencia" class="mb-4">Supervivencia y Construcción</h1>
+    <div class="row g-4 mb-5">
+                {% for producto in producto_list %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2017/02/guia-todos-trucos-consejos-minecraft.jpg?tf=3840x"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Minecraft">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Minecraft</h5>
+                    <p class="card-text flex-grow-1">Juego de construcción y supervivencia en un mundo abierto de bloques, con exploración, crafting y combate.</p>
+                    <a href="{% url 'detalles3' %}" class="btn btn-primary mt-auto">CLP$ 9.443</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://static.wikia.nocookie.net/terraria/images/f/fa/Terrarialogo.jpg/revision/latest?cb=20180414173844&path-prefix=es"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Terraria">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Terraria</h5>
+                    <p class="card-text flex-grow-1">Aventura y exploración en 2D con construcción, combate y mundos generados aleatoriamente.</p>
+                    <a href="{% url 'detalles4' %}" class="btn btn-primary mt-auto">CLP$ 6.990</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1754692865"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Stardew Valley">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Stardew Valley</h5>
+                    <p class="card-text flex-grow-1">Simulación y rol donde cultivas, crías animales, pescas y construyes relaciones en un pueblo encantador.</p>
+                    <a href="{% url 'detalles5' %}" class="btn btn-primary mt-auto">CLP$ 6.990</a>
+                </div>
+            </div>
+        </div>
+         {% endfor %}
+    </div>
+
+    <h1 id="simulacion" class="mb-4">Simulación y Vida</h1>
+    <div class="row g-4 mb-5">
+                {% for producto in producto_list %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_616x353.jpg?t=1760029137"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Sims 4">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Sims 4</h5>
+                    <p class="card-text flex-grow-1">Simulación de vida donde los jugadores crean personajes, construyen casas y gestionan relaciones y carreras.</p>
+                    <a href="{% url 'detalles6' %}" class="btn btn-primary mt-auto">CLP$ 5.990</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2025/02/todos-juegos-pokemon-ordenados-peor-mejor-cual-mejor-orden-jugarlos-4295768.jpg?tf=3840x"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Pokemon">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pokemon</h5>
+                    <p class="card-text flex-grow-1">RPG donde los jugadores capturan, entrenan y luchan con criaturas para convertirse en maestros Pokémon.</p>
+                    <a href="{% url 'detalles7' %}" class="btn btn-primary mt-auto">CLP$ 55.400</a>
+                </div>
+            </div>
+        </div>
+         {% endfor %}
+    </div>
+
+    <h1 id="multijugador" class="mb-4">Multijugador y Competitivo</h1>
+    <div class="row g-4 mb-5">
+                {% for producto in producto_list %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Among Us">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Among Us</h5>
+                    <p class="card-text flex-grow-1">Juego multijugador de deducción social, donde los jugadores completan tareas mientras descubren al impostor.</p>
+                    <a href="{% url 'detalles8' %}" class="btn btn-primary mt-auto">CLP$ 5.750</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/c6791f0f1b7b29f6304e283ac7a2cabc27c7eb0d/capsule_616x353.jpg?t=1759172507"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Peak">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Peak</h5>
+                    <p class="card-text flex-grow-1">Juego multijugador de escalada donde los jugadores cooperan para subir montañas generadas aleatoriamente y enfrentar desafíos.</p>
+                    <a href="{% url 'detalles9' %}" class="btn btn-primary mt-auto">CLP$ 5.750</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cm9wwjg2r2n9e08n4hrfeouns"
+                    class="card-img-top img-fluid" style="height: 200px; object-fit: cover;" alt="Fortnite">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Fortnite</h5>
+                    <p class="card-text flex-grow-1">Battle royale multijugador donde los jugadores construyen, luchan y compiten para ser el último en pie.</p>
+                    <a href="{% url 'detalles10' %}" class="btn btn-primary mt-auto">GRATIS</a>
+                </div>
+            </div>
+        </div>
+         {% endfor %}
+    </div>
+
+    <a href="{% url 'principal' %}" class="btn btn-primary btn-lg mb-5">VOLVER</a>
+</div>
+
+{% endblock %}

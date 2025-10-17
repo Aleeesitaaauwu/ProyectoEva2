@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+{% endblock %}
+
+{% block main %}
+
+
+<div style="background-color: #1a1a1a; padding: 20px; border-radius: 10px;">
+    <div class="container mt-4">
+        <div class="carousel-container">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2017/02/guia-todos-trucos-consejos-minecraft.jpg?tf=3840x"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/ncom/software/switch-2/70010000105851/8787627be7f26ae7984456ffd9af17bea845032cebbf59fe6eeb596dea6bb20e"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/94b5d8b3165a6fe592e406054b08a2dd24e2f848/capsule_616x353.jpg?t=1750959180"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e"
+                            class="d-block w-100" alt="...">
+
+                    </div>
+                    <div class="carousel-item">
+
+
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/capsule_616x353.jpg?t=1750273815"
+                            class="d-block w-100" alt="...">
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/c6791f0f1b7b29f6304e283ac7a2cabc27c7eb0d/capsule_616x353.jpg?t=1759172507"
+                            class="d-block w-100" alt="...">
+
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+<div class="color-inicio">
+<div class="main-text">
+  <h1>¡Bienvenido a Papus Gamer!</h1>
+  <p>Explora los mejores juegos, descubre novedades y vive la experiencia gamer.</p>
+  <a href="{% url 'biblioteca' %}" class="btn">Ver juegos</a>
+</div>
+</div>
+<div class="contenedor">
+
+</div>
+<div class="color-inicio">
+<div class="main-text">
+  <h1>¿Quieres descargar nuestro Papu Launcher?</h1>
+  <p>Apreta aquí si deseas ser parte y obtener juegos de forma</p>
+<p>rapida y eficiente en tu PC, XBOX, Play, ETC! :D</p>
+  <a href="{% url 'biblioteca' %}" class="btn">Descargar</a>
+</div>
+</div>
+
+{% endblock %}

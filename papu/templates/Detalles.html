@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="container mt-5">
+    <div class="row mb-5">
+        <div class="col-md-4">
+            <img src="{{ producto.imagen|default:'https://via.placeholder.com/300' }}" 
+                 alt="{{ producto.nombre }}" class="img-fluid rounded">
+        </div>
+        <div class="col-md-8">
+            <table class="table table-striped">
+                <tr>
+                    <th>Nombre</th>
+                    <td>{{ producto.nombre }}</td>
+                </tr>
+                <tr>
+                    <th>Precio</th>
+                    <td>{{ producto.precio }}</td>
+                </tr>
+                <tr>
+                    <th>Stock</th>
+                    <td>{{ producto.stock }}</td>
+                </tr>
+                <tr>
+                    <th>Total Bodega</th>
+                    <td>{{ producto.precio_bodega }}</td>
+                </tr>
+            </table>
+            <p>{{ producto.descripcion|default:"Descripción no disponible." }}</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
